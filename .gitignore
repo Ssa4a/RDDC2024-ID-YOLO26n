@@ -1,0 +1,36 @@
+# Data dan checkpoint lokal
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.cache
+/data/
+/datasets/
+/runs/
+/wandb/
+/weights/
+# Lingkungan dan kredensial
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+credentials.json
+token.json
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*
+*.aux
+*.synctex.gz
+*.fls
+*.fdb_latexmk
